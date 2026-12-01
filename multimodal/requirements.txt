@@ -1,0 +1,23 @@
+# MIRO Multimodal Emotion Detection — Dependencies
+# Core
+pydantic>=2.0.0
+numpy
+
+# Capture
+sounddevice
+opencv-python
+
+# STT
+faster-whisper
+
+# Face Emotion
+fer
+tensorflow
+
+# Voice Emotion
+speechbrain
+torchaudio
+
+# Text Emotion
+transformers
+torch

@@ -1,0 +1,1 @@
+"""Text emotion analysis module."""
